@@ -1,0 +1,17 @@
+{
+  "name": "monastery-mirrors",
+  "version": "0.1.0",
+  "description": "Class 6-8 NCERT light game. Plain JavaScript, CSS and Three.js (vendored in vendor/); no runtime dependencies.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "vite build --mode artifact && node tools/postsingle.mjs",
+    "preview": "vite preview",
+    "vendor:three": "node tools/vendor-three.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
